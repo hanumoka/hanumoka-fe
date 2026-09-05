@@ -32,11 +32,20 @@
 
 ## 현재 상태
 
-**시작 전입니다.** 백엔드의 0단계가 끝나면 첫 화면을 붙입니다.
+**Next.js 기초 구성이 완료됐습니다.** 백엔드의 0단계가 끝나면 첫 화면을 붙입니다.
 
 ## 기술 스택
 
 Next.js · TypeScript
+
+## 로컬 실행
+
+```bash
+npm install
+npm run dev
+```
+
+검사는 `npm run lint`와 `npm run build`로 실행합니다.
 
 ## 라이선스
 
